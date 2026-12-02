@@ -1,0 +1,531 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>miracle's Blog | miracle's Blog</title><meta name="author" content="miracle"><meta name="copyright" content="miracle"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="烟花        html, body { margin: 0; height: 100%; }     body {       overflow: hidden;       background: #06070f;       color: #e9f1ff;       font-family: -apple-system, &quot;PingFang SC&quot;, &quot;Microsof">
+<meta property="og:type" content="website">
+<meta property="og:title" content="miracle&#39;s Blog">
+<meta property="og:url" content="https://s1r1us.top/photo/index.html">
+<meta property="og:site_name" content="miracle&#39;s Blog">
+<meta property="og:description" content="烟花        html, body { margin: 0; height: 100%; }     body {       overflow: hidden;       background: #06070f;       color: #e9f1ff;       font-family: -apple-system, &quot;PingFang SC&quot;, &quot;Microsof">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://s1r1us.top/img/avatar.png">
+<meta property="article:published_time" content="2026-12-02T08:04:35.747Z">
+<meta property="article:modified_time" content="2026-12-02T08:04:35.747Z">
+<meta property="article:author" content="miracle">
+<meta property="article:tag" content="learning,recording,blog">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://s1r1us.top/img/avatar.png"><script type="application/ld+json"></script><link rel="shortcut icon" href="/img/favicon.png"><link rel="canonical" href="https://s1r1us.top/photo/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css?v=5.7.0"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        const data = { value }
+
+        if (ttl != null) {
+          data.expiry = Date.now() + ttl * 86400000
+        }
+
+        localStorage.setItem(key, JSON.stringify(data))
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return
+
+        try {
+          const data = JSON.parse(itemStr)
+
+          if (data.expiry && Date.now() > data.expiry) {
+            localStorage.removeItem(key)
+            return
+          }
+
+          return data.value
+        } catch {
+          localStorage.removeItem(key)
+        }
+      }
+    }
+
+    const scriptCache = new Map()
+    const cssCache = new Map()
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => {
+        if (scriptCache.has(url)) {
+          return scriptCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const script = document.createElement('script')
+
+          script.src = url
+          script.async = true
+
+          for (const key in attr) {
+            script.setAttribute(key, attr[key])
+          }
+
+          script.onload = resolve
+          script.onerror = reject
+
+          document.head.appendChild(script)
+        })
+
+        scriptCache.set(url, promise)
+
+        return promise
+      },
+      getCSS: (url, id) => {
+        if (cssCache.has(url)) {
+          return cssCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const link = document.createElement('link')
+
+          link.rel = 'stylesheet'
+          link.href = url
+
+          if (id) {
+            link.id = id
+          }
+
+          link.onload = resolve
+          link.onerror = reject
+
+          document.head.appendChild(link)
+        })
+
+        cssCache.set(url, promise)
+
+        return promise
+      },
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!false && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const metaThemeColor = document.querySelector('meta[name="theme-color"]')
+      const activateDarkMode = () => {
+        document.documentElement.dataset.theme = 'dark'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', '#0d0d0d')
+        }
+      }
+      const activateLightMode = () => {
+        document.documentElement.dataset.theme = 'light'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', '#ffffff')
+        }
+      }
+
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      const theme = saveToLocal.get('theme')
+    
+          theme === 'dark' ? activateDarkMode() : theme === 'light' ? activateLightMode() : null
+        
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: undefined,
+  translate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false,"highlightFullpage":false,"highlightMacStyle":false},
+  copy: {
+    success: '复制成功',
+    error: '复制失败',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: undefined,
+  lightbox: 'null',
+  Snackbar: undefined,
+  infinitegrid: {
+    js: 'https://cdn.jsdelivr.net/npm/@egjs/infinitegrid@4.13.0/dist/infinitegrid.min.js',
+    buttonText: '加载更多'
+  },
+  isPhotoFigcaption: false,
+  islazyloadPlugin: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: 'miracle\'s Blog',
+  isHighlightShrink: false,
+  isToc: false,
+  pageType: 'page'
+}</script><link rel="stylesheet" href="/css/custom.css"><meta name="generator" content="Hexo 8.1.2"></head><body><div class="bg-animation" id="web_bg" style="background-image: url(/img/background.jpg);"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="/img/avatar.png" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">3</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">4</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">2</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/link/"><i class="fa-fw fas fa-link"></i><span> 友链</span></a></div></div></div></div><div class="page" id="body-wrap"><header class="not-home-page" id="page-header" style="background-image: url(/img/background.jpg);"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><span class="site-name">miracle's Blog</span></a></span><div id="menus"><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/link/"><i class="fa-fw fas fa-link"></i><span> 友链</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="page-site-info"><h1 id="site-title"></h1></div></header><main class="layout" id="content-inner"><div id="page"><div class="container" id="article-container"><!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>烟花</title>
+  <style>
+    html, body { margin: 0; height: 100%; }
+    body {
+      overflow: hidden;
+      background: #06070f;
+      color: #e9f1ff;
+      font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    .scene { position: fixed; inset: 0; overflow: hidden; }
+
+    /* 夜空：渐变（光从画面底部中央升起来） */
+    .sky {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(
+        130% 95% at 50% 108%,
+        #2b2c58 0%,
+        #191c38 34%,
+        #0c0f21 66%,
+        #06070f 100%
+      );
+    }
+
+    /* 月亮：一个圆 + 两层外发光 */
+    .moon {
+      position: absolute;
+      right: 13%;
+      top: 11%;
+      width: clamp(46px, 6.4vw, 84px);
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: radial-gradient(circle at 36% 34%, #fffdf3, #f6ebc9 52%, #ddd0a4 100%);
+      box-shadow:
+        0 0 40px 10px rgba(255, 246, 205, 0.22),
+        0 0 120px 44px rgba(255, 240, 190, 0.10);
+    }
+
+    /* 星星：三种亮度（亮星带光晕 / 中星 / 暗星） */
+    .sky::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      opacity: 1;
+      background-image:
+        radial-gradient(2.4px 2.4px at 18% 12%, #ffffff, rgba(255,255,255,0) 70%),
+        radial-gradient(9px 9px at 18% 12%, rgba(160,200,255,.4), transparent),
+        radial-gradient(2.4px 2.4px at 64% 8%,  #ffffff, rgba(255,255,255,0) 70%),
+        radial-gradient(9px 9px at 64% 8%,  rgba(160,200,255,.4), transparent),
+        radial-gradient(2.2px 2.2px at 40% 22%, #ffffff, rgba(255,255,255,0) 70%),
+        radial-gradient(8px 8px at 40% 22%, rgba(160,200,255,.35), transparent),
+        radial-gradient(2.4px 2.4px at 82% 16%, #ffffff, rgba(255,255,255,0) 70%),
+        radial-gradient(9px 9px at 82% 16%, rgba(160,200,255,.4), transparent),
+        radial-gradient(2.2px 2.2px at 28% 30%, #ffffff, rgba(255,255,255,0) 70%),
+        radial-gradient(8px 8px at 28% 30%, rgba(160,200,255,.35), transparent),
+        radial-gradient(1.9px 1.9px at 7% 18%,  rgba(255,255,255,.95), transparent),
+        radial-gradient(1.9px 1.9px at 33% 9%,  rgba(255,255,255,.9),  transparent),
+        radial-gradient(2px 2px at 51% 14%,    rgba(255,255,255,.95), transparent),
+        radial-gradient(1.8px 1.8px at 72% 25%, rgba(235,245,255,.85), transparent),
+        radial-gradient(2px 2px at 90% 10%,    rgba(255,255,255,.9),  transparent),
+        radial-gradient(1.8px 1.8px at 12% 34%, rgba(240,248,255,.8), transparent),
+        radial-gradient(1.9px 1.9px at 46% 33%, rgba(255,255,255,.9),  transparent),
+        radial-gradient(1.8px 1.8px at 60% 38%, rgba(240,248,255,.8), transparent),
+        radial-gradient(2px 2px at 25% 42%,    rgba(255,255,255,.9),  transparent),
+        radial-gradient(1.9px 1.9px at 78% 32%, rgba(255,255,255,.85), transparent),
+        radial-gradient(1.8px 1.8px at 55% 24%, rgba(245,250,255,.85), transparent),
+        radial-gradient(1.9px 1.9px at 92% 30%, rgba(255,255,255,.85), transparent),
+        radial-gradient(1.8px 1.8px at 35% 14%, rgba(250,252,255,.85), transparent),
+        radial-gradient(1.9px 1.9px at 70% 35%, rgba(240,248,255,.8), transparent),
+        radial-gradient(1.3px 1.3px at 15% 7%,   rgba(225,238,255,.6), transparent),
+        radial-gradient(1.4px 1.4px at 41% 5%,   rgba(225,238,255,.65), transparent),
+        radial-gradient(1.3px 1.3px at 70% 4%,   rgba(230,240,255,.6), transparent),
+        radial-gradient(1.4px 1.4px at 88% 6%,   rgba(225,238,255,.65), transparent),
+        radial-gradient(1.3px 1.3px at 95% 18%,  rgba(230,240,255,.55), transparent),
+        radial-gradient(1.4px 1.4px at 4% 26%,   rgba(225,238,255,.6), transparent),
+        radial-gradient(1.3px 1.3px at 22% 21%,  rgba(235,244,255,.6), transparent),
+        radial-gradient(1.4px 1.4px at 49% 27%,  rgba(230,240,255,.55), transparent),
+        radial-gradient(1.3px 1.3px at 67% 18%,  rgba(235,244,255,.6), transparent),
+        radial-gradient(1.4px 1.4px at 85% 26%,  rgba(225,238,255,.6), transparent),
+        radial-gradient(1.3px 1.3px at 30% 37%,  rgba(230,240,255,.5), transparent),
+        radial-gradient(1.4px 1.4px at 58% 32%,  rgba(230,240,255,.55), transparent),
+        radial-gradient(1.3px 1.3px at 76% 12%,  rgba(235,244,255,.55), transparent);
+      animation: twinkle 5s ease-in-out infinite alternate;
+    }
+    @keyframes twinkle { from { opacity: .55; } to { opacity: 1; } }
+
+    /* 烟花画布 */
+    #fx {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+  <main class="scene">
+    <div class="sky"></div>
+    <div class="moon"></div>
+    <canvas id="fx"></canvas>
+  </main>
+
+  <script>
+  (function () {
+    const canvas = document.getElementById('fx');
+    const ctx = canvas.getContext('2d');
+    let W = 0, H = 0, dpr = 1, last = 0, next = 0, nextVolley = 0;
+    const rockets = [], sparks = [];
+
+    function resize() {
+      dpr = 1; // 压到 1 倍分辨率：烟花是发光效果，视觉几乎无差，但每帧像素少一半以上
+      W = canvas.clientWidth || window.innerWidth;
+      H = canvas.clientHeight || window.innerHeight;
+      canvas.width = Math.max(1, Math.round(W * dpr));
+      canvas.height = Math.max(1, Math.round(H * dpr));
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function pickHue(kind) {
+      if (kind === 'heart') return [350, 345, 335, 0][(Math.random() * 4) | 0];
+      if (kind === 'star')  return [48, 42, 205, 260, 55][(Math.random() * 5) | 0];
+      return [2, 45, 330, 210, 190, 285, 130, 20][(Math.random() * 8) | 0];
+    }
+
+    function starVertices() {
+      const v = [];
+      for (let i = 0; i < 10; i++) {
+        const a = (Math.PI * 2 * i) / 10 - Math.PI / 2;
+        const r = (i % 2 === 0) ? 1 : 0.5;
+        v.push([Math.cos(a) * r, Math.sin(a) * r]);
+      }
+      return v;
+    }
+
+    function polylineSample(verts, n) {
+      const pts = [], total = verts.length;
+      for (let i = 0; i < n; i++) {
+        const seg = (i / n) * total, idx = Math.floor(seg) % total, f = seg - Math.floor(seg);
+        const a = verts[idx], b = verts[(idx + 1) % total];
+        pts.push([a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f]);
+      }
+      return pts;
+    }
+
+    function shapePoints(kind, n) {
+      if (kind === 'circle') {
+        const pts = [];
+        for (let i = 0; i < n; i++) {
+          const a = (Math.PI * 2 * i) / n;
+          pts.push([Math.cos(a), Math.sin(a)]);
+        }
+        return pts;
+      }
+      if (kind === 'heart') {
+        const pts = [];
+        for (let i = 0; i < n; i++) {
+          const t = (Math.PI * 2 * i) / n;
+          const x = 16 * Math.pow(Math.sin(t), 3);
+          const y = 13 * Math.cos(t) - 5 * Math.cos(2 * t) - 2 * Math.cos(3 * t) - Math.cos(4 * t);
+          pts.push([x / 16, -y / 16]);
+        }
+        return pts;
+      }
+      return polylineSample(starVertices(), n);
+    }
+
+    function launch() {
+      const kinds = ['bloom', 'bloom', 'bloom', 'heart'];
+      const kind = kinds[(Math.random() * kinds.length) | 0];
+      rockets.push({
+        x: W * (0.1 + Math.random() * 0.8),
+        y: H * 0.9,
+        vx: (Math.random() - 0.5) * 0.6,
+        vy: -(7 + Math.random() * 2.5),
+        target: H * (0.06 + Math.random() * 0.35),
+        kind,
+        hue: pickHue(kind),
+        trail: [],
+        dead: false,
+      });
+    }
+
+    function explode(r) {
+      const n = 110 + ((Math.random() * 70) | 0);
+
+      // 绽放：火星从中心向四面八方随机飞散（不是圆环）
+      if (r.kind === 'bloom') {
+        const bn = 230 + ((Math.random() * 90) | 0);
+        for (let i = 0; i < bn; i++) {
+          const a = Math.random() * Math.PI * 2;
+          const speed = 2 + Math.random() * 4;
+          sparks.push({
+            x: r.x, y: r.y,
+            vx: Math.cos(a) * speed,
+            vy: Math.sin(a) * speed,
+            grav: 0.028, life: 1,
+            decay: 0.004 + Math.random() * 0.006,
+            hue: r.hue + (Math.random() * 22 - 11),
+            size: 1.5 + Math.random() * 1.7,
+            px: r.x, py: r.y,
+          });
+        }
+        r.dead = true;
+        return;
+      }
+
+      const radius = 55 + Math.random() * 75;
+      const pts = shapePoints(r.kind, n);
+      for (let i = 0; i < n; i++) {
+        const tx = r.x + pts[i][0] * radius;
+        const ty = r.y + pts[i][1] * radius;
+        const dx = tx - r.x, dy = ty - r.y;
+        const d = Math.hypot(dx, dy) || 1;
+        const speed = d * 0.045;
+        sparks.push({
+          x: r.x, y: r.y,
+          vx: (dx / d) * speed, vy: (dy / d) * speed,
+          grav: 0.028, life: 1,
+          decay: 0.004 + Math.random() * 0.006,
+          hue: r.hue + (Math.random() * 22 - 11),
+          size: 1.5 + Math.random() * 1.7,
+          px: r.x, py: r.y,
+        });
+      }
+      r.dead = true;
+    }
+
+    function step(k) {
+      // 齐放：分成两波，每波十来朵，中间隔 1.8 秒，降低峰值压力
+      if (performance.now() > nextVolley) {
+        const batch = 11 + ((Math.random() * 4) | 0);
+        for (let i = 0; i < batch; i++) {
+          setTimeout(launch, i * 60 + Math.random() * 90);
+        }
+        setTimeout(() => {
+          for (let i = 0; i < batch; i++) {
+            setTimeout(launch, i * 60 + Math.random() * 90);
+          }
+        }, 1800);
+        nextVolley = performance.now() + 10000 + Math.random() * 4000;
+      }
+      if (performance.now() > next && rockets.length + sparks.length < 9000) {
+        launch();
+        next = performance.now() + 700 + Math.random() * 900;
+      }
+      for (let i = rockets.length - 1; i >= 0; i--) {
+        const r = rockets[i];
+        r.trail.push([r.x, r.y]);
+        if (r.trail.length > 6) r.trail.shift();
+        r.x += r.vx * k; r.y += r.vy * k; r.vy += 0.06 * k;
+        if (r.y <= r.target || r.vy >= -0.5) explode(r);
+        if (r.dead) rockets.splice(i, 1);
+      }
+      const friction = Math.pow(0.96, k);
+      for (let i = sparks.length - 1; i >= 0; i--) {
+        const p = sparks[i];
+        p.px = p.x; p.py = p.y;
+        p.x += p.vx * k; p.y += p.vy * k;
+        p.vx *= friction;
+        p.vy = p.vy * friction + p.grav * k;
+        p.life -= p.decay * k;
+        if (p.life <= 0) sparks.splice(i, 1);
+      }
+    }
+
+    function draw() {
+      ctx.globalCompositeOperation = 'destination-out';
+      ctx.fillStyle = 'rgba(0,0,0,0.16)';
+      ctx.fillRect(0, 0, W, H);
+      ctx.globalCompositeOperation = 'lighter';
+      ctx.lineCap = 'round';
+      for (const r of rockets) {
+        if (r.trail.length > 1) {
+          ctx.beginPath();
+          ctx.moveTo(r.trail[0][0], r.trail[0][1]);
+          for (let i = 1; i < r.trail.length; i++) ctx.lineTo(r.trail[i][0], r.trail[i][1]);
+          ctx.strokeStyle = `hsla(${r.hue}, 100%, 78%, 0.5)`;
+          ctx.lineWidth = 2;
+          ctx.stroke();
+        }
+        ctx.beginPath();
+        ctx.arc(r.x, r.y, 1.9, 0, Math.PI * 2);
+        ctx.fillStyle = `hsla(${r.hue}, 100%, 88%, 0.95)`;
+        ctx.fill();
+      }
+      for (const p of sparks) {
+        const a = Math.max(0, Math.min(1, p.life));
+        const s = p.size * (0.8 + a * 1.2);
+        ctx.fillStyle = `hsla(${p.hue}, 100%, ${62 + a * 28}%, ${a})`;
+        ctx.fillRect(p.x - s / 2, p.y - s / 2, s, s);
+      }
+      ctx.globalCompositeOperation = 'source-over';
+    }
+
+    function frame(t) {
+      if (!last) last = t;
+      const dt = Math.min(t - last, 50);
+      last = t;
+      step(dt / 16.667);
+      draw();
+      requestAnimationFrame(frame);
+    }
+
+    resize();
+    window.addEventListener('resize', resize);
+    requestAnimationFrame(frame);
+  })();
+  </script>
+</body>
+</html>
+</div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="/img/avatar.png" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info-name">miracle</div><div class="author-info-description">keeping moving and moving forward</div><div class="site-data"><a href="/archives/"><div class="headline">文章</div><div class="length-num">3</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">4</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">2</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/miraclezznx"><i class="fab fa-github"></i><span>Follow Me</span></a><div class="card-info-social-icons"><a class="social-icon" href="https://github.com/miraclezznx" target="_blank" title=""><i class="fab fa-github"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">本站持续更新中，欢迎关注</div></div><div class="sticky_layout"><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/12/02/hello-world/" title="Hello World">Hello World</a><time datetime="2026-12-02T08:04:35.745Z" title="发表于 2026-12-02 16:04:35">2026-12-02</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/12/01/python%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0%EF%BC%881%EF%BC%89/" title="Python 学习笔记（1）">Python 学习笔记（1）</a><time datetime="2026-12-01T13:51:37.000Z" title="发表于 2026-12-01 21:51:37">2026-12-01</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/09/10/building_my_blog/" title="杂谈">杂谈</a><time datetime="2026-09-10T11:57:03.000Z" title="发表于 2026-09-10 19:57:03">2026-09-10</time></div></div></div></div><div class="card-widget card-categories"><div class="item-headline"><i class="fas fa-folder-open"></i><span>分类</span></div>
+          <ul class="card-category-list" id="aside-cat-list">
+            <li class="card-category-list-item "><a class="card-category-list-link" href="/categories/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/"><span class="card-category-list-name">学习笔记</span><span class="card-category-list-count">1</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/%E9%9A%8F%E7%AC%94/"><span class="card-category-list-name">随笔</span><span class="card-category-list-count">1</span></a></li>
+          </ul></div><div class="card-widget card-tags"><div class="item-headline"><i class="fas fa-tags"></i><span>标签</span></div><div class="card-tag-cloud"><a href="/tags/Python/" style="font-size: 1.1em; color: #999">Python</a> <a href="/tags/%E5%8D%9A%E5%AE%A2/" style="font-size: 1.1em; color: #999">博客</a> <a href="/tags/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/" style="font-size: 1.1em; color: #999">学习笔记</a> <a href="/tags/Hexo/" style="font-size: 1.1em; color: #999">Hexo</a></div></div><div class="card-widget card-archives">
+    <div class="item-headline"><i class="fas fa-archive"></i><span>归档</span></div>
+  
+    <ul class="card-archive-list">
+      
+        <li class="card-archive-list-item">
+          <a class="card-archive-list-link" href="/archives/2026/12/">
+            <span class="card-archive-list-date">
+              十二月 2026
+            </span>
+            <span class="card-archive-list-count">2</span>
+          </a>
+        </li>
+      
+        <li class="card-archive-list-item">
+          <a class="card-archive-list-link" href="/archives/2026/09/">
+            <span class="card-archive-list-date">
+              九月 2026
+            </span>
+            <span class="card-archive-list-count">1</span>
+          </a>
+        </li>
+      
+    </ul>
+  </div><div class="card-widget card-webinfo"><div class="item-headline"><i class="fas fa-chart-line"></i><span>网站信息</span></div><div class="webinfo"><div class="webinfo-item"><div class="item-name">文章数目 :</div><div class="item-count">3</div></div><div class="webinfo-item"><div class="item-name">本站访客数 :</div><div class="item-count" id="busuanzi_value_site_uv"><i class="fa-solid fa-spinner fa-spin"></i></div></div><div class="webinfo-item"><div class="item-name">本站总浏览量 :</div><div class="item-count" id="busuanzi_value_site_pv"><i class="fa-solid fa-spinner fa-spin"></i></div></div><div class="webinfo-item"><div class="item-name">最后更新时间 :</div><div class="item-count" id="last-push-date" data-lastPushDate="2026-12-02T08:04:48.765Z"><i class="fa-solid fa-spinner fa-spin"></i></div></div></div></div></div></div></main><footer id="footer"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2025 - 2026 By miracle</span><span class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 8.1.2</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.7.0</a></span></div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js?v=5.7.0"></script><script src="/js/main.js?v=5.7.0"></script><div class="js-pjax"></div><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script></div></body></html>
